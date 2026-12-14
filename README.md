@@ -69,3 +69,4 @@ Yes. Denoise sliders operate on the working color space, so apply it before your
 Magic Bullet and Renoiser are trademarks of Red Giant, now part of Maxon. This page is an independent quick-start reference and is not affiliated with or endorsed by Maxon.
 
 <!-- m:3aa2f71dda -->
+
